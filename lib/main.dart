@@ -13,8 +13,8 @@ class MainApp extends StatelessWidget {
       home: Scaffold(
         body: Center(
           child: Column(
-            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-            crossAxisAlignment: CrossAxisAlignment.end,
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
              Text('Hello World!'),
              Text('Bienvenue dans Flutter'),
@@ -31,35 +31,12 @@ class MainApp extends StatelessWidget {
               ),
              ),
           Stack(
-            alignment: Alignment.topRight,
+            alignment: Alignment.center,
             children: [
               Container(
                 width: 200, height: 200,
-                color: Colors.blue[100],
-              ),
-            ],
-          ),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              Icon(Icons.home, color: Colors.blue, size: 40),
-              Icon(Icons.star, color: Colors.amber, size: 40),
-              Icon(Icons.settings, color: Colors.grey, size: 40),
-              Icon(Icons.person, color: Colors.purple, size: 40),
-            ],
-          ),
-          Column(
-            mainAxisAlignment: MainAxisAlignment.start,
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              Text('Titre principal', style:TextStyle(fontSize: 22)),
-              SizedBox(height: 20),
-              Icon(Icons.thumb_up,color:Colors.green,size:40),
-            ],
-          ),
-          
-          Icon(
+                color: Colors.blue[100]),
+                Icon(
                 Icons.star,
                 size: 100,
                 color: Colors.amber,
@@ -68,14 +45,33 @@ class MainApp extends StatelessWidget {
                 "superposé",
                 style: TextStyle(
                   fontSize: 20, fontWeight:
-                   FontWeight.bold,
-                    ),
-              
-              ),
+                   FontWeight.bold),)
+                  ], 
+                 ),
+  Row(
+  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+  crossAxisAlignment: CrossAxisAlignment.center,
+  children: [
+    Icon(Icons.home, color: Colors.blue, size: 40),
+    Icon(Icons.star, color: Colors.amber, size: 40),
+    Icon(Icons.settings, color: Colors.grey, size: 40),
+    Icon(Icons.person, color: Colors.purple, size: 40),
+  ],
+),
+           
+          Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              Text('Titre principal', style:TextStyle(fontSize: 22)),
+              SizedBox(height: 20),
+              Icon(Icons.thumb_up,color:Colors.green,size:40),
             ],
+          )
+            ],
+          ),
         ),
-    ),
-    ),
+      ),
     );
   }
 }
